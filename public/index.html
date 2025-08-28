@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Transcription Client</title>
+</head>
+
+
+<body>
+  <h1>Video Subtitle API</h1>
+  
+  <section>
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="login()">Login here</button>
+    <p id="login-status"></p>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Upload Video</h2>
+    <input type="file" id="videoFile" accept="video/*" />
+    <button onclick="uploadVideo()">Upload your video to get Subtitles</button>
+    <p id="upload-status"></p>
+  </section>
+
+  <hr />
+  
+  <section>
+    <h2>My Videos</h2>
+    <input type="text" id="video-search" placeholder="Search by filename" />
+    <button onclick="fetchVideos()">Get my transcribed videos</button>
+
+    <ul id="video-list"></ul>
+
+    <div id="pagination-controls">
+      <button id="prev" onclick="changePage(-1)">Previous</button>
+
+      <span id="page-info"></span>
+
+      <button id="next" onclick="changePage(1)">Next</button>
+
+    </div>
+  </section>
+
+  <script src="webscript.js"></script>
+</body>
+</html>
